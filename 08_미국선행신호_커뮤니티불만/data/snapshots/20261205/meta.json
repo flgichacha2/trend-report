@@ -1,0 +1,19 @@
+{
+ "date": "20261205",
+ "finished_at": "2026-12-05T05:28:51",
+ "elapsed_sec": 249.9,
+ "rows": 786,
+ "new": 566,
+ "status": {
+  "PH": "ok 347",
+  "HN": "ok ask 64 / show 351",
+  "Reddit": "ok 0/8 (차단·실패: SaaS:HTTPError404, Entrepreneur:HTTPError429, productivity:HTTPError404, chrome_extensions:HTTPError429, excel:HTTPError404, smallbusiness:HTTPError429, automation:HTTPError404, nocode:HTTPError429)",
+  "GitHub": "ok 24",
+  "YC": {
+   "skipped": false,
+   "last": "20261205"
+  }
+ },
+ "prev_snapshot": "20261127",
+ "complete": true
+}

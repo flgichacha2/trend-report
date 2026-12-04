@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-05",
+ "days": 2,
+ "prev_snapshot": "20261127",
+ "status": {
+  "PH": "ok 347",
+  "HN": "ok ask 64 / show 351",
+  "Reddit": "ok 0/8 (차단·실패: SaaS:HTTPError404, Entrepreneur:HTTPError429, productivity:HTTPError404, chrome_extensions:HTTPError429, excel:HTTPError404, smallbusiness:HTTPError429, automation:HTTPError404, nocode:HTTPError429)",
+  "GitHub": "ok 24",
+  "YC": {
+   "skipped": false,
+   "last": "20261205"
+  }
+ },
+ "counts": {
+  "GitHub": 24,
+  "HN Ask": 64,
+  "PH": 347,
+  "Show HN": 351
+ },
+ "new_counts": {
+  "GitHub": 21,
+  "HN Ask": 64,
+  "PH": 130,
+  "Show HN": 351
+ },
+ "launch_cats": {
+  "개발도구·코딩": 109,
+  "AI 에이전트": 102,
+  "콘텐츠·디자인·영상": 59,
+  "문서·생산성": 56,
+  "MCP·LLM 인프라": 38,
+  "음성·전화": 38,
+  "데이터·분석": 34,
+  "브라우저·확장": 34,
+  "영업·마케팅": 16,
+  "교육": 16,
+  "로봇·하드웨어": 12,
+  "보안": 9,
+  "재무·회계": 8,
+  "채용·HR": 7,
+  "법무·컴플라이언스": 6,
+  "커머스·리테일": 6,
+  "부동산·건설": 2,
+  "헬스케어": 2,
+  "고객지원": 1,
+  "물류·공급망": 1
+ },
+ "launch_n": 502,
+ "req_n": 3,
+ "req_by_src": {
+  "HN Ask": 3
+ },
+ "pains": {
+  "반복 수작업": 3,
+  "대안 찾기": 1,
+  "품질·버그 불만": 1
+ },
+ "objs": {
+  "AI 사용(ChatGPT·Claude 등)": 2,
+  "엑셀·스프레드시트": 1,
+  "탭·북마크·브라우저": 1
+ },
+ "ideas_req": {
+  "엑셀 수식·정리 도우미": 1
+ },
+ "ideas_launch": {
+  "고객 리뷰·피드백 모아보기": 15,
+  "유튜브·회의·웨비나 요약 노트": 7,
+  "인보이스·영수증 자동 수집": 4,
+  "가격·페이지 변경 모니터링 알림": 4,
+  "이메일 후속조치·요약 비서": 3,
+  "탭·북마크 AI 정리/다시찾기": 3,
+  "엑셀 수식·정리 도우미": 3,
+  "집중·시간 기록(자동 타임시트)": 3,
+  "SNS·링크드인 게시/리드 수집": 2,
+  "구직 지원서 자동 맞춤": 2,
+  "민감정보 마스킹 후 AI 붙여넣기": 2
+ },
+ "gh_new_repos": [
+  "mattpocock/skills",
+  "bitcoin/bitcoin",
+  "thesysdev/openui",
+  "andrewyng/openworker",
+  "Universidade-Livre/ciencia-da-computacao",
+  "ravindu644/Droidspaces-OSS",
+  "Infisical/infisical",
+  "ChromeDevTools/chrome-devtools-mcp",
+  "TauricResearch/TradingAgents",
+  "anthropics/formal-math"
+ ],
+ "gh_daily_top": [
+  [
+   "mattpocock/skills",
+   743,
+   "Skills for Real Engineers. Straight from my .agents directory."
+  ],
+  [
+   "bitcoin/bitcoin",
+   47,
+   "Bitcoin Core integration/staging tree"
+  ],
+  [
+   "thesysdev/openui",
+   222,
+   "The Open Standard for Generative UI"
+  ],
+  [
+   "andrewyng/openworker",
+   291,
+   ""
+  ],
+  [
+   "Universidade-Livre/ciencia-da-computacao",
+   58,
+   "🎓 Um caminho para a educação autodidata em Ciência da Computação!"
+  ]
+ ],
+ "ph_new": [
+  [
+   "Doodle 1.0 for Windows",
+   "Talk into any app, get meeting notes, grow new skills"
+  ],
+  [
+   "finerd split",
+   "An AI agent for splitting expenses in your group chat"
+  ],
+  [
+   "MAI Transcribe 2.5",
+   "Speech-to-text for 65 languages at $0.10 per audio hour"
+  ],
+  [
+   "Pictory",
+   "Make complete videos in Pictory, Claude, or ChatGPT"
+  ],
+  [
+   "MiniMax M4",
+   "Scaling intelligence under compute constraints"
+  ],
+  [
+   "Deeta",
+   "Remembers what you need to know about your contacts"
+  ],
+  [
+   "Laravel Rust",
+   "Laravel's full-stack framework, reimagined in Rust"
+  ],
+  [
+   "Google Search Console AI Insights",
+   "Track your website's visibility in Google AI Search"
+  ]
+ ],
+ "show_top": [
+  [
+   "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+   277
+  ],
+  [
+   "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+   184
+  ],
+  [
+   "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+   146
+  ],
+  [
+   "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+   138
+  ],
+  [
+   "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+   94
+  ]
+ ],
+ "req_top": [
+  [
+   "HN Ask",
+   "Ask HN: Why Aren't You Vibecoding?",
+   31
+  ],
+  [
+   "HN Ask",
+   "Ask HN: Do you merge PRs manually?",
+   2
+  ],
+  [
+   "HN Ask",
+   "Ask HN: Do you find LLMs inefficient for non-coding work?",
+   1
+  ]
+ ],
+ "yc": {
+  "date": "2026-12-05",
+  "total": 6415,
+  "batch_counts": {
+   "Winter 2024": 248,
+   "Summer 2024": 248,
+   "Fall 2024": 94,
+   "Winter 2025": 164,
+   "Spring 2025": 143,
+   "Summer 2025": 167,
+   "Fall 2025": 146,
+   "Winter 2026": 197,
+   "Spring 2026": 191,
+   "Summer 2026": 226,
+   "Fall 2026": 239
+  },
+  "recent_batches": [
+   "Summer 2026",
+   "Fall 2026"
+  ],
+  "recent_n": 465,
+  "recent_cat_share": {
+   "로봇·하드웨어": 30.1,
+   "AI 에이전트": 28.4,
+   "개발도구·코딩": 18.3,
+   "교육": 12.5,
+   "데이터·분석": 11.8,
+   "헬스케어": 11.0,
+   "재무·회계": 6.0,
+   "문서·생산성": 5.6,
+   "보안": 4.9,
+   "물류·공급망": 4.1,
+   "콘텐츠·디자인·영상": 4.1,
+   "영업·마케팅": 4.1,
+   "MCP·LLM 인프라": 4.1,
+   "법무·컴플라이언스": 3.7,
+   "부동산·건설": 3.4,
+   "보험": 3.2,
+   "커머스·리테일": 2.6,
+   "음성·전화": 2.4,
+   "채용·HR": 1.9,
+   "고객지원": 0.4,
+   "브라우저·확장": 0.2
+  }
+ },
+ "yc_prev": {
+  "date": "2026-11-27",
+  "total": 6409,
+  "batch_counts": {
+   "Winter 2024": 248,
+   "Summer 2024": 248,
+   "Fall 2024": 94,
+   "Winter 2025": 164,
+   "Spring 2025": 143,
+   "Summer 2025": 166,
+   "Fall 2025": 146,
+   "Winter 2026": 198,
+   "Spring 2026": 193,
+   "Summer 2026": 226,
+   "Fall 2026": 238
+  },
+  "recent_batches": [
+   "Summer 2026",
+   "Fall 2026"
+  ],
+  "recent_n": 464,
+  "recent_cat_share": {
+   "로봇·하드웨어": 29.7,
+   "AI 에이전트": 27.2,
+   "개발도구·코딩": 18.1,
+   "교육": 12.7,
+   "데이터·분석": 11.6,
+   "헬스케어": 10.8,
+   "재무·회계": 5.8,
+   "문서·생산성": 5.6,
+   "보안": 5.0,
+   "MCP·LLM 인프라": 4.3,
+   "콘텐츠·디자인·영상": 4.3,
+   "물류·공급망": 4.1,
+   "영업·마케팅": 3.9,
+   "법무·컴플라이언스": 3.9,
+   "부동산·건설": 3.4,
+   "보험": 3.4,
+   "음성·전화": 2.6,
+   "커머스·리테일": 2.4,
+   "채용·HR": 2.2,
+   "고객지원": 0.4,
+   "브라우저·확장": 0.4
+  }
+ }
+}

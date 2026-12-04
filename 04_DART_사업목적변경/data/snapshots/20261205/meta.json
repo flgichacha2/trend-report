@@ -1,0 +1,12 @@
+{
+ "date": "20261205",
+ "finished_at": "2026-12-05T04:57:19",
+ "elapsed_sec": 294.9,
+ "route": "KIND",
+ "requests": 164,
+ "window_from": "2026-11-27",
+ "window_to": "2026-12-05",
+ "next_from": "2026-12-05",
+ "prev_snapshot": "20261127",
+ "complete": true
+}

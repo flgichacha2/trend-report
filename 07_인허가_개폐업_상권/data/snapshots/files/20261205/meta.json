@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-05",
+ "slugs": {
+  "general_restaurants": {
+   "downloaded_at": "2026-12-05T05:15:48",
+   "rows_total": 2314893,
+   "area_rows": 44096
+  },
+  "bakeries": {
+   "downloaded_at": "2026-12-05T05:17:15",
+   "rows_total": 71380,
+   "area_rows": 2513
+  },
+  "karaoke_rooms": {
+   "downloaded_at": "2026-12-05T05:17:48",
+   "rows_total": 64442,
+   "area_rows": 708
+  },
+  "fitness_centers": {
+   "downloaded_at": "2026-12-05T05:18:09",
+   "rows_total": 28158,
+   "area_rows": 1291
+  },
+  "pc_bangs": {
+   "downloaded_at": "2026-12-05T05:18:46",
+   "rows_total": 82871,
+   "area_rows": 594
+  },
+  "lodgings": {
+   "downloaded_at": "2026-12-05T05:19:14",
+   "rows_total": 59113,
+   "area_rows": 1213
+  },
+  "beauty_salons": {
+   "downloaded_at": "2026-12-05T05:21:30",
+   "rows_total": 462373,
+   "area_rows": 9959
+  },
+  "laundries": {
+   "downloaded_at": "2026-12-05T05:22:12",
+   "rows_total": 67489,
+   "area_rows": 773
+  },
+  "animal_hospitals": {
+   "downloaded_at": "2026-12-05T05:22:25",
+   "rows_total": 10681,
+   "area_rows": 264
+  },
+  "pet_grooming": {
+   "downloaded_at": "2026-12-05T05:22:39",
+   "rows_total": 16395,
+   "area_rows": 492
+  },
+  "animal_boarding": {
+   "downloaded_at": "2026-12-05T05:22:52",
+   "rows_total": 10184,
+   "area_rows": 358
+  },
+  "food_vending_machines": {
+   "downloaded_at": "2026-12-05T05:24:11",
+   "rows_total": 271428,
+   "area_rows": 1709
+  },
+  "martial_arts_dojo": {
+   "downloaded_at": "2026-12-05T05:24:34",
+   "rows_total": 32985,
+   "area_rows": 562
+  }
+ }
+}

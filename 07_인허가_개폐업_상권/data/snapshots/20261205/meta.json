@@ -1,0 +1,26 @@
+{
+ "date": "20261205",
+ "finished_at": "2026-12-05T05:24:41",
+ "elapsed_sec": 1506.9,
+ "api_rows": 490,
+ "api_ok": [
+  "rest_cafes"
+ ],
+ "file_slugs": [
+  "general_restaurants",
+  "bakeries",
+  "karaoke_rooms",
+  "fitness_centers",
+  "pc_bangs",
+  "lodgings",
+  "beauty_salons",
+  "laundries",
+  "animal_hospitals",
+  "pet_grooming",
+  "animal_boarding",
+  "food_vending_machines",
+  "martial_arts_dojo"
+ ],
+ "prev_snapshot": "20261127",
+ "complete": true
+}
