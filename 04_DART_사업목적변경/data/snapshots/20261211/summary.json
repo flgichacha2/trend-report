@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-11",
+ "route": "KIND",
+ "route_note": "",
+ "window": {
+  "from": "2026-12-05",
+  "to": "2026-12-11"
+ },
+ "notices_listed": 31,
+ "notices_new": 31,
+ "notices_parsed_new": 29,
+ "pending": 0,
+ "aoi_change_corps": 14,
+ "purpose_change_corps": 4,
+ "purpose_added_corps": 4,
+ "by_market": {
+  "코스닥": 3,
+  "코넥스": 1
+ },
+ "theme_counts": {
+  "AI(인공지능)": 1,
+  "데이터센터": 1,
+  "클라우드·SW·빅데이터": 1,
+  "반도체": 1,
+  "바이오·헬스케어": 1,
+  "신재생·에너지·전력": 1,
+  "희토류·핵심광물·소재": 1,
+  "양자": 1,
+  "부동산·임대·건설": 1,
+  "식품·농업·외식": 1
+ },
+ "hot3_corps": [
+  "벡트로보틱스"
+ ],
+ "bulk10_corps": []
+}

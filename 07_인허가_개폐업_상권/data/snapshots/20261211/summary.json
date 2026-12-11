@@ -1,0 +1,1327 @@
+{
+ "date": "2026-12-11",
+ "days": 30,
+ "api_status": {
+  "general_restaurants": "ok",
+  "rest_cafes": "ok",
+  "bakeries": "ok",
+  "karaoke_rooms": "건너뜀: HTTPError(403)",
+  "fitness_centers": "건너뜀: HTTPError(403)",
+  "pc_bangs": "건너뜀: HTTPError(403)",
+  "lodgings": "건너뜀: HTTPError(403)",
+  "beauty_salons": "건너뜀: HTTPError(403)",
+  "laundries": "건너뜀: HTTPError(403)",
+  "animal_hospitals": "건너뜀: HTTPError(403)",
+  "pet_grooming": "건너뜀: HTTPError(403)",
+  "animal_boarding": "건너뜀: HTTPError(403)",
+  "food_vending_machines": "건너뜀: HTTPError(403)",
+  "martial_arts_dojo": "건너뜀: HTTPError(403)"
+ },
+ "api": {
+  "서울 강남구": {
+   "open": 198,
+   "close": 210,
+   "open7": 25,
+   "close7": 18,
+   "open_real": 112,
+   "close_real": 119,
+   "open7_real": 15,
+   "close7_real": 11,
+   "open_by_type": [
+    [
+     "일반음식점",
+     "기타",
+     29
+    ],
+    [
+     "일반음식점",
+     "한식",
+     20
+    ],
+    [
+     "휴게음식점",
+     "기타 휴게음식점",
+     17
+    ],
+    [
+     "휴게음식점",
+     "커피숍",
+     10
+    ],
+    [
+     "일반음식점",
+     "경양식",
+     8
+    ],
+    [
+     "제과점",
+     "제과점영업",
+     8
+    ]
+   ],
+   "close_by_type": [
+    [
+     "일반음식점",
+     "한식",
+     28
+    ],
+    [
+     "일반음식점",
+     "기타",
+     22
+    ],
+    [
+     "일반음식점",
+     "경양식",
+     12
+    ],
+    [
+     "휴게음식점",
+     "커피숍",
+     10
+    ],
+    [
+     "일반음식점",
+     "일식",
+     6
+    ],
+    [
+     "휴게음식점",
+     "기타 휴게음식점",
+     5
+    ]
+   ],
+   "popup_open": 86,
+   "short_close": 91
+  },
+  "성남 분당구": {
+   "open": 71,
+   "close": 74,
+   "open7": 13,
+   "close7": 9,
+   "open_real": 35,
+   "close_real": 40,
+   "open7_real": 5,
+   "close7_real": 4,
+   "open_by_type": [
+    [
+     "일반음식점",
+     "한식",
+     8
+    ],
+    [
+     "휴게음식점",
+     "커피숍",
+     5
+    ],
+    [
+     "휴게음식점",
+     "편의점",
+     5
+    ],
+    [
+     "휴게음식점",
+     "기타 휴게음식점",
+     3
+    ],
+    [
+     "일반음식점",
+     "기타",
+     2
+    ],
+    [
+     "일반음식점",
+     "외국음식전문점(인도,태국등)",
+     2
+    ]
+   ],
+   "close_by_type": [
+    [
+     "휴게음식점",
+     "커피숍",
+     9
+    ],
+    [
+     "일반음식점",
+     "한식",
+     7
+    ],
+    [
+     "제과점",
+     "제과점영업",
+     5
+    ],
+    [
+     "휴게음식점",
+     "일반조리판매",
+     4
+    ],
+    [
+     "일반음식점",
+     "기타",
+     3
+    ],
+    [
+     "일반음식점",
+     "일식",
+     3
+    ]
+   ],
+   "popup_open": 36,
+   "short_close": 34
+  },
+  "인천 영종(옛 중구)": {
+   "open": 26,
+   "close": 28,
+   "open7": 3,
+   "close7": 7,
+   "open_real": 26,
+   "close_real": 27,
+   "open7_real": 3,
+   "close7_real": 6,
+   "open_by_type": [
+    [
+     "일반음식점",
+     "한식",
+     7
+    ],
+    [
+     "휴게음식점",
+     "기타 휴게음식점",
+     4
+    ],
+    [
+     "휴게음식점",
+     "커피숍",
+     4
+    ],
+    [
+     "일반음식점",
+     "호프/통닭",
+     3
+    ],
+    [
+     "일반음식점",
+     "경양식",
+     1
+    ],
+    [
+     "일반음식점",
+     "기타",
+     1
+    ]
+   ],
+   "close_by_type": [
+    [
+     "일반음식점",
+     "한식",
+     8
+    ],
+    [
+     "일반음식점",
+     "기타",
+     6
+    ],
+    [
+     "휴게음식점",
+     "커피숍",
+     3
+    ],
+    [
+     "일반음식점",
+     "식육(숯불구이)",
+     2
+    ],
+    [
+     "일반음식점",
+     "호프/통닭",
+     2
+    ],
+    [
+     "일반음식점",
+     "경양식",
+     1
+    ]
+   ],
+   "popup_open": 0,
+   "short_close": 1
+  },
+  "제주 서귀포시": {
+   "open": 60,
+   "close": 58,
+   "open7": 7,
+   "close7": 9,
+   "open_real": 60,
+   "close_real": 38,
+   "open7_real": 7,
+   "close7_real": 7,
+   "open_by_type": [
+    [
+     "일반음식점",
+     "한식",
+     25
+    ],
+    [
+     "휴게음식점",
+     "커피숍",
+     5
+    ],
+    [
+     "휴게음식점",
+     "기타 휴게음식점",
+     4
+    ],
+    [
+     "휴게음식점",
+     "다방",
+     4
+    ],
+    [
+     "일반음식점",
+     "패밀리레스트랑",
+     3
+    ],
+    [
+     "일반음식점",
+     "분식",
+     3
+    ]
+   ],
+   "close_by_type": [
+    [
+     "일반음식점",
+     "한식",
+     11
+    ],
+    [
+     "휴게음식점",
+     "커피숍",
+     5
+    ],
+    [
+     "일반음식점",
+     "패밀리레스트랑",
+     3
+    ],
+    [
+     "휴게음식점",
+     "편의점",
+     3
+    ],
+    [
+     "일반음식점",
+     "중국식",
+     2
+    ],
+    [
+     "휴게음식점",
+     "다방",
+     2
+    ]
+   ],
+   "popup_open": 0,
+   "short_close": 20
+  }
+ },
+ "files": {
+  "karaoke_rooms": {
+   "asof": "2026-12-05",
+   "areas": {
+    "서울 강남구": {
+     "open": 0,
+     "close": 1,
+     "open7": 0,
+     "close7": 1,
+     "open_real": 0,
+     "close_real": 1,
+     "open7_real": 0,
+     "close7_real": 1,
+     "open_by_type": [],
+     "close_by_type": [
+      [
+       "노래연습장",
+       "노래연습장업",
+       1
+      ]
+     ],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "성남 분당구": {
+     "open": 0,
+     "close": 1,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 1,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [
+      [
+       "노래연습장",
+       "노래연습장업",
+       1
+      ]
+     ],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "인천 영종(옛 중구)": {
+     "open": 1,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 1,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [
+      [
+       "노래연습장",
+       "노래연습장업",
+       1
+      ]
+     ],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "제주 서귀포시": {
+     "open": 0,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    }
+   }
+  },
+  "fitness_centers": {
+   "asof": "2026-12-05",
+   "areas": {
+    "서울 강남구": {
+     "open": 1,
+     "close": 1,
+     "open7": 0,
+     "close7": 1,
+     "open_real": 1,
+     "close_real": 1,
+     "open7_real": 0,
+     "close7_real": 1,
+     "open_by_type": [
+      [
+       "체력단련장",
+       "체력단련장업",
+       1
+      ]
+     ],
+     "close_by_type": [
+      [
+       "체력단련장",
+       "체력단련장업",
+       1
+      ]
+     ],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "성남 분당구": {
+     "open": 2,
+     "close": 2,
+     "open7": 0,
+     "close7": 2,
+     "open_real": 2,
+     "close_real": 2,
+     "open7_real": 0,
+     "close7_real": 2,
+     "open_by_type": [
+      [
+       "체력단련장",
+       "체력단련장업",
+       2
+      ]
+     ],
+     "close_by_type": [
+      [
+       "체력단련장",
+       "체력단련장업",
+       2
+      ]
+     ],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "인천 영종(옛 중구)": {
+     "open": 1,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 1,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [
+      [
+       "체력단련장",
+       "체력단련장업",
+       1
+      ]
+     ],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "제주 서귀포시": {
+     "open": 0,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    }
+   }
+  },
+  "pc_bangs": {
+   "asof": "2026-12-05",
+   "areas": {
+    "서울 강남구": {
+     "open": 0,
+     "close": 1,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 1,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [
+      [
+       "PC방",
+       "인터넷컴퓨터게임시설제공업",
+       1
+      ]
+     ],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "성남 분당구": {
+     "open": 0,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "인천 영종(옛 중구)": {
+     "open": 0,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "제주 서귀포시": {
+     "open": 1,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 1,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [
+      [
+       "PC방",
+       "인터넷컴퓨터게임시설제공업",
+       1
+      ]
+     ],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    }
+   }
+  },
+  "lodgings": {
+   "asof": "2026-12-05",
+   "areas": {
+    "서울 강남구": {
+     "open": 3,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 3,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [
+      [
+       "숙박업",
+       "숙박업(생활)",
+       2
+      ],
+      [
+       "숙박업",
+       "관광호텔",
+       1
+      ]
+     ],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "성남 분당구": {
+     "open": 0,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "인천 영종(옛 중구)": {
+     "open": 1,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 1,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [
+      [
+       "숙박업",
+       "숙박업(생활)",
+       1
+      ]
+     ],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "제주 서귀포시": {
+     "open": 1,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 1,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [
+      [
+       "숙박업",
+       "숙박업 기타",
+       1
+      ]
+     ],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    }
+   }
+  },
+  "beauty_salons": {
+   "asof": "2026-12-05",
+   "areas": {
+    "서울 강남구": {
+     "open": 36,
+     "close": 25,
+     "open7": 4,
+     "close7": 6,
+     "open_real": 36,
+     "close_real": 25,
+     "open7_real": 4,
+     "close7_real": 6,
+     "open_by_type": [
+      [
+       "미용업",
+       "피부미용업",
+       13
+      ],
+      [
+       "미용업",
+       "일반미용업",
+       12
+      ],
+      [
+       "미용업",
+       "네일아트업",
+       5
+      ],
+      [
+       "미용업",
+       "메이크업업",
+       5
+      ],
+      [
+       "미용업",
+       "기타",
+       1
+      ]
+     ],
+     "close_by_type": [
+      [
+       "미용업",
+       "일반미용업",
+       13
+      ],
+      [
+       "미용업",
+       "메이크업업",
+       6
+      ],
+      [
+       "미용업",
+       "네일아트업",
+       3
+      ],
+      [
+       "미용업",
+       "피부미용업",
+       3
+      ]
+     ],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "성남 분당구": {
+     "open": 10,
+     "close": 14,
+     "open7": 3,
+     "close7": 1,
+     "open_real": 10,
+     "close_real": 14,
+     "open7_real": 3,
+     "close7_real": 1,
+     "open_by_type": [
+      [
+       "미용업",
+       "일반미용업",
+       6
+      ],
+      [
+       "미용업",
+       "네일아트업",
+       2
+      ],
+      [
+       "미용업",
+       "메이크업업",
+       1
+      ],
+      [
+       "미용업",
+       "피부미용업",
+       1
+      ]
+     ],
+     "close_by_type": [
+      [
+       "미용업",
+       "일반미용업",
+       7
+      ],
+      [
+       "미용업",
+       "네일아트업",
+       3
+      ],
+      [
+       "미용업",
+       "피부미용업",
+       3
+      ],
+      [
+       "미용업",
+       "메이크업업",
+       1
+      ]
+     ],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "인천 영종(옛 중구)": {
+     "open": 0,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "제주 서귀포시": {
+     "open": 6,
+     "close": 4,
+     "open7": 2,
+     "close7": 0,
+     "open_real": 6,
+     "close_real": 4,
+     "open7_real": 2,
+     "close7_real": 0,
+     "open_by_type": [
+      [
+       "미용업",
+       "일반미용업",
+       3
+      ],
+      [
+       "미용업",
+       "네일아트업",
+       1
+      ],
+      [
+       "미용업",
+       "메이크업업",
+       1
+      ],
+      [
+       "미용업",
+       "피부미용업",
+       1
+      ]
+     ],
+     "close_by_type": [
+      [
+       "미용업",
+       "피부미용업",
+       3
+      ],
+      [
+       "미용업",
+       "네일아트업",
+       1
+      ]
+     ],
+     "popup_open": 0,
+     "short_close": 0
+    }
+   }
+  },
+  "laundries": {
+   "asof": "2026-12-05",
+   "areas": {
+    "서울 강남구": {
+     "open": 0,
+     "close": 1,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 1,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [
+      [
+       "세탁업",
+       "일반세탁업",
+       1
+      ]
+     ],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "성남 분당구": {
+     "open": 0,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "인천 영종(옛 중구)": {
+     "open": 0,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "제주 서귀포시": {
+     "open": 0,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    }
+   }
+  },
+  "animal_hospitals": {
+   "asof": "2026-12-05",
+   "areas": {
+    "서울 강남구": {
+     "open": 0,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "성남 분당구": {
+     "open": 2,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 2,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [
+      [
+       "동물병원",
+       "",
+       2
+      ]
+     ],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "인천 영종(옛 중구)": {
+     "open": 0,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "제주 서귀포시": {
+     "open": 0,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    }
+   }
+  },
+  "pet_grooming": {
+   "asof": "2026-12-05",
+   "areas": {
+    "서울 강남구": {
+     "open": 1,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 1,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [
+      [
+       "동물미용업",
+       "",
+       1
+      ]
+     ],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "성남 분당구": {
+     "open": 1,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 1,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [
+      [
+       "동물미용업",
+       "",
+       1
+      ]
+     ],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "인천 영종(옛 중구)": {
+     "open": 1,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 1,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [
+      [
+       "동물미용업",
+       "",
+       1
+      ]
+     ],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "제주 서귀포시": {
+     "open": 1,
+     "close": 1,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 1,
+     "close_real": 1,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [
+      [
+       "동물미용업",
+       "",
+       1
+      ]
+     ],
+     "close_by_type": [
+      [
+       "동물미용업",
+       "",
+       1
+      ]
+     ],
+     "popup_open": 0,
+     "short_close": 0
+    }
+   }
+  },
+  "animal_boarding": {
+   "asof": "2026-12-05",
+   "areas": {
+    "서울 강남구": {
+     "open": 0,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "성남 분당구": {
+     "open": 0,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "인천 영종(옛 중구)": {
+     "open": 1,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 1,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [
+      [
+       "동물위탁관리업",
+       "",
+       1
+      ]
+     ],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "제주 서귀포시": {
+     "open": 1,
+     "close": 1,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 1,
+     "close_real": 1,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [
+      [
+       "동물위탁관리업",
+       "",
+       1
+      ]
+     ],
+     "close_by_type": [
+      [
+       "동물위탁관리업",
+       "",
+       1
+      ]
+     ],
+     "popup_open": 0,
+     "short_close": 0
+    }
+   }
+  },
+  "food_vending_machines": {
+   "asof": "2026-12-05",
+   "areas": {
+    "서울 강남구": {
+     "open": 3,
+     "close": 1,
+     "open7": 0,
+     "close7": 1,
+     "open_real": 3,
+     "close_real": 1,
+     "open7_real": 0,
+     "close7_real": 1,
+     "open_by_type": [
+      [
+       "식품자동판매기업",
+       "식품자동판매기영업",
+       3
+      ]
+     ],
+     "close_by_type": [
+      [
+       "식품자동판매기업",
+       "식품자동판매기영업",
+       1
+      ]
+     ],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "성남 분당구": {
+     "open": 1,
+     "close": 3,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 1,
+     "close_real": 3,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [
+      [
+       "식품자동판매기업",
+       "식품자동판매기영업",
+       1
+      ]
+     ],
+     "close_by_type": [
+      [
+       "식품자동판매기업",
+       "식품자동판매기영업",
+       3
+      ]
+     ],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "인천 영종(옛 중구)": {
+     "open": 1,
+     "close": 2,
+     "open7": 0,
+     "close7": 1,
+     "open_real": 1,
+     "close_real": 2,
+     "open7_real": 0,
+     "close7_real": 1,
+     "open_by_type": [
+      [
+       "식품자동판매기업",
+       "식품자동판매기영업",
+       1
+      ]
+     ],
+     "close_by_type": [
+      [
+       "식품자동판매기업",
+       "식품자동판매기영업",
+       2
+      ]
+     ],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "제주 서귀포시": {
+     "open": 0,
+     "close": 4,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 4,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [
+      [
+       "식품자동판매기업",
+       "식품자동판매기영업",
+       4
+      ]
+     ],
+     "popup_open": 0,
+     "short_close": 0
+    }
+   }
+  },
+  "martial_arts_dojo": {
+   "asof": "2026-12-05",
+   "areas": {
+    "서울 강남구": {
+     "open": 0,
+     "close": 1,
+     "open7": 0,
+     "close7": 1,
+     "open_real": 0,
+     "close_real": 1,
+     "open7_real": 0,
+     "close7_real": 1,
+     "open_by_type": [],
+     "close_by_type": [
+      [
+       "체육도장업",
+       "",
+       1
+      ]
+     ],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "성남 분당구": {
+     "open": 1,
+     "close": 1,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 1,
+     "close_real": 1,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [
+      [
+       "체육도장업",
+       "태권도",
+       1
+      ]
+     ],
+     "close_by_type": [
+      [
+       "체육도장업",
+       "권투",
+       1
+      ]
+     ],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "인천 영종(옛 중구)": {
+     "open": 0,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    },
+    "제주 서귀포시": {
+     "open": 0,
+     "close": 0,
+     "open7": 0,
+     "close7": 0,
+     "open_real": 0,
+     "close_real": 0,
+     "open7_real": 0,
+     "close7_real": 0,
+     "open_by_type": [],
+     "close_by_type": [],
+     "popup_open": 0,
+     "short_close": 0
+    }
+   }
+  }
+ },
+ "file_info": {
+  "last_file_date": "2026-12-05",
+  "downloaded": false
+ }
+}

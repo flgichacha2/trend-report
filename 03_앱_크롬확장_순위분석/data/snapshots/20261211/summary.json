@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-11",
+ "collected_at": "2026-12-11T13:32:04",
+ "elapsed_sec": 240.4,
+ "rows_by_store": {
+  "appstore": 400,
+  "appstore_itunes": 2591,
+  "gplay": 2727
+ },
+ "chrome_rows": 871,
+ "chrome_unique": 799
+}
