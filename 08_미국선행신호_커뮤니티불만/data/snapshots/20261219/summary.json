@@ -1,0 +1,316 @@
+{
+ "date": "2026-12-19",
+ "days": 2,
+ "prev_snapshot": "20261211",
+ "status": {
+  "PH": "ok 353",
+  "HN": "ok ask 91 / show 436",
+  "Reddit": "ok 0/8 (차단·실패: SaaS:HTTPError404, Entrepreneur:HTTPError429, productivity:HTTPError404, chrome_extensions:HTTPError429, excel:HTTPError404, smallbusiness:HTTPError429, automation:HTTPError404, nocode:HTTPError429)",
+  "GitHub": "ok 29",
+  "YC": {
+   "skipped": false,
+   "last": "20261219"
+  }
+ },
+ "counts": {
+  "GitHub": 29,
+  "HN Ask": 91,
+  "PH": 353,
+  "Show HN": 436
+ },
+ "new_counts": {
+  "GitHub": 24,
+  "HN Ask": 91,
+  "PH": 136,
+  "Show HN": 436
+ },
+ "launch_cats": {
+  "개발도구·코딩": 120,
+  "AI 에이전트": 118,
+  "MCP·LLM 인프라": 62,
+  "문서·생산성": 61,
+  "콘텐츠·디자인·영상": 60,
+  "브라우저·확장": 52,
+  "음성·전화": 44,
+  "데이터·분석": 30,
+  "영업·마케팅": 23,
+  "로봇·하드웨어": 16,
+  "교육": 13,
+  "법무·컴플라이언스": 10,
+  "보안": 9,
+  "커머스·리테일": 7,
+  "채용·HR": 7,
+  "재무·회계": 6,
+  "물류·공급망": 4,
+  "부동산·건설": 2,
+  "고객지원": 2,
+  "헬스케어": 2
+ },
+ "launch_n": 596,
+ "req_n": 9,
+ "req_by_src": {
+  "HN Ask": 9
+ },
+ "pains": {
+  "대안 찾기": 3,
+  "품질·버그 불만": 3,
+  "도구 찾기": 2,
+  "개인정보·보안": 2,
+  "반복 수작업": 1,
+  "가격·구독 부담": 1
+ },
+ "objs": {
+  "SNS·콘텐츠 발행": 3,
+  "탭·북마크·브라우저": 2,
+  "AI 사용(ChatGPT·Claude 등)": 1,
+  "PDF·문서": 1,
+  "이메일·받은편지함": 1,
+  "인보이스·결제·회계": 1,
+  "비밀번호·보안·개인정보": 1
+ },
+ "ideas_req": {
+  "유튜브·회의·웨비나 요약 노트": 1
+ },
+ "ideas_launch": {
+  "고객 리뷰·피드백 모아보기": 14,
+  "이메일 후속조치·요약 비서": 8,
+  "유튜브·회의·웨비나 요약 노트": 6,
+  "엑셀 수식·정리 도우미": 6,
+  "웹페이지 표·목록 → 시트 추출": 5,
+  "인보이스·영수증 자동 수집": 5,
+  "탭·북마크 AI 정리/다시찾기": 5,
+  "가격·페이지 변경 모니터링 알림": 4,
+  "구직 지원서 자동 맞춤": 3,
+  "집중·시간 기록(자동 타임시트)": 3,
+  "민감정보 마스킹 후 AI 붙여넣기": 2,
+  "반복 웹 업무 녹화→자동 실행": 2,
+  "SNS·링크드인 게시/리드 수집": 2
+ },
+ "gh_new_repos": [
+  "mattpocock/skills",
+  "Leonxlnx/cinetic",
+  "openai/plugins",
+  "php/php-src",
+  "google-gemini/gemini-skills",
+  "commaai/openpilot",
+  "shanraisshan/claude-code-best-practice",
+  "obra/superpowers",
+  "unitycatalog/unitycatalog",
+  "fastrepl/anarlog"
+ ],
+ "gh_daily_top": [
+  [
+   "mattpocock/skills",
+   1242,
+   "Skills for Real Engineers. Straight from my .agents directory."
+  ],
+  [
+   "Leonxlnx/cinetic",
+   768,
+   "Cinematic launch films and motion design from code, directed by your coding agent."
+  ],
+  [
+   "openai/plugins",
+   1117,
+   "OpenAI Plugins"
+  ],
+  [
+   "php/php-src",
+   41,
+   "The PHP Interpreter"
+  ],
+  [
+   "google-gemini/gemini-skills",
+   711,
+   "Skills for the Gemini API, SDK and model/agent interactions"
+  ]
+ ],
+ "ph_new": [
+  [
+   "TinySearch",
+   "Web search API built for agents"
+  ],
+  [
+   "Gamabl",
+   "Play and make 3D games by chatting"
+  ],
+  [
+   "Revolte 2.0",
+   "Your always-on software factory. You approve what ships."
+  ],
+  [
+   "Vaultite",
+   "In knowledge base that you and all your AIs write together"
+  ],
+  [
+   "Ichi Go",
+   "From a prompt to a 3D house and permit plans"
+  ],
+  [
+   "Cubicles",
+   "A world for builders to showcase, explore, and connect"
+  ],
+  [
+   "StackBlaze",
+   "Take AI-generated apps from prototype to production"
+  ],
+  [
+   "Suzu Transcribe",
+   "Turn a song into sheet music for every instrument"
+  ]
+ ],
+ "show_top": [
+  [
+   "Show HN: I'm 80 and built a wisdom playground with AI",
+   498
+  ],
+  [
+   "Show HN: A relief map you can pour water on",
+   97
+  ],
+  [
+   "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+   77
+  ],
+  [
+   "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+   74
+  ],
+  [
+   "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+   61
+  ]
+ ],
+ "req_top": [
+  [
+   "HN Ask",
+   "Ask HN: Google disabled my company's billing mail out of the blue",
+   310
+  ],
+  [
+   "HN Ask",
+   "Ask HN: How should I securely shred documents now?",
+   131
+  ],
+  [
+   "HN Ask",
+   "Tell HN: Reddit now forcing authentication on desktop browser",
+   7
+  ],
+  [
+   "HN Ask",
+   "Ask HN: Senate Bill 122 – How did this happen?",
+   2
+  ],
+  [
+   "HN Ask",
+   "Tell HN: Reddit seems to have dropped the multireddit feature?",
+   1
+  ],
+  [
+   "HN Ask",
+   "Ask HN: How do you find purpose in work you're increasingly removed from?",
+   1
+  ],
+  [
+   "HN Ask",
+   "I Made an Alternative to IDM Free Open Source 3X Faster",
+   0
+  ],
+  [
+   "HN Ask",
+   "Ask HN: What does the internet without ads look like?",
+   0
+  ]
+ ],
+ "yc": {
+  "date": "2026-12-19",
+  "total": 6422,
+  "batch_counts": {
+   "Winter 2024": 248,
+   "Summer 2024": 247,
+   "Fall 2024": 94,
+   "Winter 2025": 166,
+   "Spring 2025": 143,
+   "Summer 2025": 168,
+   "Fall 2025": 146,
+   "Winter 2026": 198,
+   "Spring 2026": 191,
+   "Summer 2026": 226,
+   "Fall 2026": 239
+  },
+  "recent_batches": [
+   "Summer 2026",
+   "Fall 2026"
+  ],
+  "recent_n": 465,
+  "recent_cat_share": {
+   "로봇·하드웨어": 30.1,
+   "AI 에이전트": 28.6,
+   "개발도구·코딩": 18.1,
+   "교육": 12.7,
+   "데이터·분석": 12.3,
+   "헬스케어": 11.0,
+   "재무·회계": 6.0,
+   "문서·생산성": 5.8,
+   "보안": 5.2,
+   "영업·마케팅": 4.1,
+   "물류·공급망": 4.1,
+   "콘텐츠·디자인·영상": 4.1,
+   "MCP·LLM 인프라": 3.9,
+   "법무·컴플라이언스": 3.7,
+   "부동산·건설": 3.4,
+   "보험": 3.2,
+   "커머스·리테일": 2.6,
+   "음성·전화": 2.4,
+   "채용·HR": 1.9,
+   "고객지원": 0.4,
+   "브라우저·확장": 0.2
+  }
+ },
+ "yc_prev": {
+  "date": "2026-12-05",
+  "total": 6415,
+  "batch_counts": {
+   "Winter 2024": 248,
+   "Summer 2024": 248,
+   "Fall 2024": 94,
+   "Winter 2025": 164,
+   "Spring 2025": 143,
+   "Summer 2025": 167,
+   "Fall 2025": 146,
+   "Winter 2026": 197,
+   "Spring 2026": 191,
+   "Summer 2026": 226,
+   "Fall 2026": 239
+  },
+  "recent_batches": [
+   "Summer 2026",
+   "Fall 2026"
+  ],
+  "recent_n": 465,
+  "recent_cat_share": {
+   "로봇·하드웨어": 30.1,
+   "AI 에이전트": 28.4,
+   "개발도구·코딩": 18.3,
+   "교육": 12.5,
+   "데이터·분석": 11.8,
+   "헬스케어": 11.0,
+   "재무·회계": 6.0,
+   "문서·생산성": 5.6,
+   "보안": 4.9,
+   "물류·공급망": 4.1,
+   "콘텐츠·디자인·영상": 4.1,
+   "영업·마케팅": 4.1,
+   "MCP·LLM 인프라": 4.1,
+   "법무·컴플라이언스": 3.7,
+   "부동산·건설": 3.4,
+   "보험": 3.2,
+   "커머스·리테일": 2.6,
+   "음성·전화": 2.4,
+   "채용·HR": 1.9,
+   "고객지원": 0.4,
+   "브라우저·확장": 0.2
+  }
+ }
+}
