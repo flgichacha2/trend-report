@@ -1,0 +1,293 @@
+{
+ "date": "2026-12-25",
+ "days": 2,
+ "prev_snapshot": "20261219",
+ "status": {
+  "PH": "ok 354",
+  "HN": "ok ask 110 / show 375",
+  "Reddit": "ok 0/8 (차단·실패: SaaS:HTTPError404, Entrepreneur:HTTPError404, productivity:HTTPError429, chrome_extensions:HTTPError404, excel:HTTPError429, smallbusiness:HTTPError404, automation:HTTPError429, nocode:HTTPError404)",
+  "GitHub": "ok 33",
+  "YC": {
+   "skipped": true,
+   "last": "20261219"
+  }
+ },
+ "counts": {
+  "GitHub": 33,
+  "HN Ask": 110,
+  "PH": 354,
+  "Show HN": 375
+ },
+ "new_counts": {
+  "GitHub": 28,
+  "HN Ask": 110,
+  "PH": 108,
+  "Show HN": 375
+ },
+ "launch_cats": {
+  "개발도구·코딩": 123,
+  "AI 에이전트": 109,
+  "콘텐츠·디자인·영상": 55,
+  "MCP·LLM 인프라": 55,
+  "음성·전화": 52,
+  "브라우저·확장": 52,
+  "문서·생산성": 47,
+  "데이터·분석": 32,
+  "로봇·하드웨어": 15,
+  "교육": 13,
+  "영업·마케팅": 13,
+  "보안": 10,
+  "헬스케어": 10,
+  "커머스·리테일": 9,
+  "법무·컴플라이언스": 5,
+  "재무·회계": 4,
+  "채용·HR": 2,
+  "고객지원": 1,
+  "물류·공급망": 1
+ },
+ "launch_n": 511,
+ "req_n": 5,
+ "req_by_src": {
+  "HN Ask": 5
+ },
+ "pains": {
+  "도구 찾기": 3,
+  "품질·버그 불만": 2,
+  "대안 찾기": 1,
+  "가격·구독 부담": 1,
+  "고객·매출 확보": 1
+ },
+ "objs": {
+  "AI 사용(ChatGPT·Claude 등)": 4,
+  "고객지원·리뷰": 1,
+  "인보이스·결제·회계": 1,
+  "CRM·리드·영업": 1
+ },
+ "ideas_req": {},
+ "ideas_launch": {
+  "고객 리뷰·피드백 모아보기": 16,
+  "집중·시간 기록(자동 타임시트)": 8,
+  "유튜브·회의·웨비나 요약 노트": 5,
+  "반복 웹 업무 녹화→자동 실행": 4,
+  "엑셀 수식·정리 도우미": 4,
+  "탭·북마크 AI 정리/다시찾기": 3,
+  "민감정보 마스킹 후 AI 붙여넣기": 2,
+  "가격·페이지 변경 모니터링 알림": 2,
+  "웹페이지 표·목록 → 시트 추출": 2,
+  "구직 지원서 자동 맞춤": 2,
+  "SNS·링크드인 게시/리드 수집": 1,
+  "인보이스·영수증 자동 수집": 1
+ },
+ "gh_new_repos": [
+  "nextlevelbuilder/ui-ux-pro-max-skill",
+  "google-gemini/demolab",
+  "google/skills",
+  "NVIDIA/NOCA",
+  "earendil-works/pi",
+  "stablyai/orca",
+  "kalil0321/reverse-api-engineer",
+  "f/prompts.chat",
+  "hacksider/Deep-Live-Cam",
+  "alibaba/open-code-review"
+ ],
+ "gh_daily_top": [
+  [
+   "nextlevelbuilder/ui-ux-pro-max-skill",
+   1267,
+   "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+  ],
+  [
+   "google-gemini/demolab",
+   550,
+   "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+  ],
+  [
+   "google/skills",
+   265,
+   "Agent Skills for Google products and technologies"
+  ],
+  [
+   "NVIDIA/NOCA",
+   1654,
+   "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+  ],
+  [
+   "earendil-works/pi",
+   424,
+   "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+  ]
+ ],
+ "ph_new": [
+  [
+   "Stream My Drone",
+   "Live stream your DJI drone from your phone, no computer"
+  ],
+  [
+   "Clips Collect",
+   "Chord diagrams that sync to your guitar videos"
+  ],
+  [
+   "n8n Werk",
+   "Run coding agents and bots in one open-source workspace"
+  ],
+  [
+   "21st",
+   "Teach your coding agent your design taste"
+  ],
+  [
+   "Roblox Build",
+   "Describe a game and Roblox builds it, right on your phone"
+  ],
+  [
+   "Fastdive",
+   "Talk to your Mac: it sees your screen and does the work"
+  ],
+  [
+   "Prismfold",
+   "A kaleidoscope camera you play by folding your iPhone"
+  ],
+  [
+   "Railway Express",
+   "Give every coding agent its own copy of your cloud stack"
+  ]
+ ],
+ "show_top": [
+  [
+   "Show HN: Tracking HN sentiment on AI labs and their models",
+   481
+  ],
+  [
+   "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   328
+  ],
+  [
+   "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+   197
+  ],
+  [
+   "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+   146
+  ],
+  [
+   "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+   93
+  ]
+ ],
+ "req_top": [
+  [
+   "HN Ask",
+   "Tell HN: Claude is stopping my everything",
+   732
+  ],
+  [
+   "HN Ask",
+   "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   436
+  ],
+  [
+   "HN Ask",
+   "Warn HN: Vultr server down for 3 days, support unreachable",
+   135
+  ],
+  [
+   "HN Ask",
+   "Ask HN: Software companis in post AI era",
+   1
+  ],
+  [
+   "HN Ask",
+   "Ask HN: Open-source alternatives for Claude Code for 100+ subagent flows",
+   1
+  ]
+ ],
+ "yc": {
+  "date": "2026-12-19",
+  "total": 6422,
+  "batch_counts": {
+   "Winter 2024": 248,
+   "Summer 2024": 247,
+   "Fall 2024": 94,
+   "Winter 2025": 166,
+   "Spring 2025": 143,
+   "Summer 2025": 168,
+   "Fall 2025": 146,
+   "Winter 2026": 198,
+   "Spring 2026": 191,
+   "Summer 2026": 226,
+   "Fall 2026": 239
+  },
+  "recent_batches": [
+   "Summer 2026",
+   "Fall 2026"
+  ],
+  "recent_n": 465,
+  "recent_cat_share": {
+   "로봇·하드웨어": 30.1,
+   "AI 에이전트": 28.6,
+   "개발도구·코딩": 18.1,
+   "교육": 12.7,
+   "데이터·분석": 12.3,
+   "헬스케어": 11.0,
+   "재무·회계": 6.0,
+   "문서·생산성": 5.8,
+   "보안": 5.2,
+   "영업·마케팅": 4.1,
+   "물류·공급망": 4.1,
+   "콘텐츠·디자인·영상": 4.1,
+   "MCP·LLM 인프라": 3.9,
+   "법무·컴플라이언스": 3.7,
+   "부동산·건설": 3.4,
+   "보험": 3.2,
+   "커머스·리테일": 2.6,
+   "음성·전화": 2.4,
+   "채용·HR": 1.9,
+   "고객지원": 0.4,
+   "브라우저·확장": 0.2
+  }
+ },
+ "yc_prev": {
+  "date": "2026-12-05",
+  "total": 6415,
+  "batch_counts": {
+   "Winter 2024": 248,
+   "Summer 2024": 248,
+   "Fall 2024": 94,
+   "Winter 2025": 164,
+   "Spring 2025": 143,
+   "Summer 2025": 167,
+   "Fall 2025": 146,
+   "Winter 2026": 197,
+   "Spring 2026": 191,
+   "Summer 2026": 226,
+   "Fall 2026": 239
+  },
+  "recent_batches": [
+   "Summer 2026",
+   "Fall 2026"
+  ],
+  "recent_n": 465,
+  "recent_cat_share": {
+   "로봇·하드웨어": 30.1,
+   "AI 에이전트": 28.4,
+   "개발도구·코딩": 18.3,
+   "교육": 12.5,
+   "데이터·분석": 11.8,
+   "헬스케어": 11.0,
+   "재무·회계": 6.0,
+   "문서·생산성": 5.6,
+   "보안": 4.9,
+   "물류·공급망": 4.1,
+   "콘텐츠·디자인·영상": 4.1,
+   "영업·마케팅": 4.1,
+   "MCP·LLM 인프라": 4.1,
+   "법무·컴플라이언스": 3.7,
+   "부동산·건설": 3.4,
+   "보험": 3.2,
+   "커머스·리테일": 2.6,
+   "음성·전화": 2.4,
+   "채용·HR": 1.9,
+   "고객지원": 0.4,
+   "브라우저·확장": 0.2
+  }
+ }
+}
